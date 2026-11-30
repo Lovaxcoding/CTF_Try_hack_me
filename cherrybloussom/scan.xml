@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.94SVN scan initiated Mon Nov 30 05:10:01 2026 as: nmap -vvv -p 22,139,445 -4 -sC -sV -oA scan 10.82.155.126 -->
+<nmaprun scanner="nmap" args="nmap -vvv -p 22,139,445 -4 -sC -sV -oA scan 10.82.155.126" start="1796004601" startstr="Mon Nov 30 05:10:01 2026" version="7.94SVN" xmloutputversion="1.05">
+<scaninfo type="connect" protocol="tcp" numservices="3" services="22,139,445"/>
+<verbose level="3"/>
+<debugging level="0"/>
+<taskbegin task="NSE" time="1796004601"/>
+<taskend task="NSE" time="1796004601"/>
+<taskbegin task="NSE" time="1796004601"/>
+<taskend task="NSE" time="1796004601"/>
+<taskbegin task="NSE" time="1796004601"/>
+<taskend task="NSE" time="1796004601"/>
+<taskbegin task="Ping Scan" time="1796004601"/>
+<hosthint><status state="up" reason="unknown-response" reason_ttl="0"/>
+<address addr="10.82.155.126" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<taskend task="Ping Scan" time="1796004602" extrainfo="1 total hosts"/>
+<taskbegin task="Parallel DNS resolution of 1 host." time="1796004602"/>
+<taskend task="Parallel DNS resolution of 1 host." time="1796004602"/>
+<taskbegin task="Connect Scan" time="1796004602"/>
+<taskend task="Connect Scan" time="1796004602" extrainfo="3 total ports"/>
+<taskbegin task="Service scan" time="1796004602"/>
+<taskend task="Service scan" time="1796004614" extrainfo="3 services on 1 host"/>
+<taskbegin task="NSE" time="1796004614"/>
+<taskend task="NSE" time="1796004620"/>
+<taskbegin task="NSE" time="1796004620"/>
+<taskend task="NSE" time="1796004620"/>
+<taskbegin task="NSE" time="1796004620"/>
+<taskend task="NSE" time="1796004620"/>
+<host starttime="1796004602" endtime="1796004620"><status state="up" reason="conn-refused" reason_ttl="0"/>
+<address addr="10.82.155.126" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="ssh" product="OpenSSH" version="7.6p1 Ubuntu 4ubuntu0.3" extrainfo="Ubuntu Linux; protocol 2.0" ostype="Linux" method="probed" conf="10"><cpe>cpe:/a:openbsd:openssh:7.6p1</cpe><cpe>cpe:/o:linux:linux_kernel</cpe></service><script id="ssh-hostkey" output="&#xa;  2048 21:ee:30:4f:f8:f7:9f:32:6e:42:95:f2:1a:1a:04:d3 (RSA)&#xa;ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDKc/7PuGrQ4Lxftvthh93ErX7zaSQc1O0jgk/tcmxe9xkcl4psN8ZzUg7ca9yVWxjyyyFQtpqoPi0nUuSRfGSsoBGFYXXipf6uZZ3FSOtgiMVnxKNliFcZ9JHVgAlhsxON/TIcClWgKY5FkjKesWNQFliYD0AG1cT8pDIWVhxIUfD9z7ZBix9otYIcAzoDl2Zn+COX1ueYYEtsm3R0CThm3cSTUdyj43fTXxGSdfE2B5VZ5whnG2dy3mwHUDQJwEdrNfadVEbn4vaMTOHJHGsj9l5MBAcUoK0d+uUI0xi49C67KeOjEXLE3qFaZ3GutNjdk3PqoQCJ9K1bJI7jrSIr&#xa;  256 dc:fc:de:d6:ec:43:61:00:54:9b:7c:40:1e:8f:52:c4 (ECDSA)&#xa;ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBEeAGAJHeiLl1wlePWrIQHmVHJDtgIITUOAmMOHawS2XR772Sui65bkCtSqTzUHhXiKpCnSUnXs1iYDttfmhrmc=&#xa;  256 12:81:25:6e:08:64:f6:ef:f5:0c:58:71:18:38:a5:c6 (ED25519)&#xa;ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOHCtTOq99vqGAOB/7Yii6wfllmq7ml6kmEOrPeUurfX"><table>
+<elem key="key">AAAAB3NzaC1yc2EAAAADAQABAAABAQDKc/7PuGrQ4Lxftvthh93ErX7zaSQc1O0jgk/tcmxe9xkcl4psN8ZzUg7ca9yVWxjyyyFQtpqoPi0nUuSRfGSsoBGFYXXipf6uZZ3FSOtgiMVnxKNliFcZ9JHVgAlhsxON/TIcClWgKY5FkjKesWNQFliYD0AG1cT8pDIWVhxIUfD9z7ZBix9otYIcAzoDl2Zn+COX1ueYYEtsm3R0CThm3cSTUdyj43fTXxGSdfE2B5VZ5whnG2dy3mwHUDQJwEdrNfadVEbn4vaMTOHJHGsj9l5MBAcUoK0d+uUI0xi49C67KeOjEXLE3qFaZ3GutNjdk3PqoQCJ9K1bJI7jrSIr</elem>
+<elem key="bits">2048</elem>
+<elem key="fingerprint">21ee304ff8f79f326e4295f21a1a04d3</elem>
+<elem key="type">ssh-rsa</elem>
+</table>
+<table>
+<elem key="key">AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBEeAGAJHeiLl1wlePWrIQHmVHJDtgIITUOAmMOHawS2XR772Sui65bkCtSqTzUHhXiKpCnSUnXs1iYDttfmhrmc=</elem>
+<elem key="bits">256</elem>
+<elem key="fingerprint">dcfcded6ec436100549b7c401e8f52c4</elem>
+<elem key="type">ecdsa-sha2-nistp256</elem>
+</table>
+<table>
+<elem key="key">AAAAC3NzaC1lZDI1NTE5AAAAIOHCtTOq99vqGAOB/7Yii6wfllmq7ml6kmEOrPeUurfX</elem>
+<elem key="bits">256</elem>
+<elem key="fingerprint">1281256e0864f6eff50c58711838a5c6</elem>
+<elem key="type">ssh-ed25519</elem>
+</table>
+</script></port>
+<port protocol="tcp" portid="139"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="netbios-ssn" product="Samba smbd" version="3.X - 4.X" extrainfo="workgroup: WORKGROUP" hostname="UBUNTU" method="probed" conf="10"><cpe>cpe:/a:samba:samba</cpe></service></port>
+<port protocol="tcp" portid="445"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="netbios-ssn" product="Samba smbd" version="4.7.6-Ubuntu" extrainfo="workgroup: WORKGROUP" hostname="UBUNTU" method="probed" conf="10"><cpe>cpe:/a:samba:samba</cpe></service></port>
+</ports>
+<hostscript><script id="clock-skew" output="mean: 0s, deviation: 0s, median: -1s"><elem key="median">-1</elem>
+<elem key="mean">0</elem>
+<elem key="count">3</elem>
+<elem key="stddev">0</elem>
+</script><script id="nbstat" output="NetBIOS name: UBUNTU, NetBIOS user: &lt;unknown&gt;, NetBIOS MAC: &lt;unknown&gt; (unknown)&#xa;Names:&#xa;  UBUNTU&lt;00&gt;           Flags: &lt;unique&gt;&lt;active&gt;&#xa;  UBUNTU&lt;03&gt;           Flags: &lt;unique&gt;&lt;active&gt;&#xa;  UBUNTU&lt;20&gt;           Flags: &lt;unique&gt;&lt;active&gt;&#xa;  \x01\x02__MSBROWSE__\x02&lt;01&gt;  Flags: &lt;group&gt;&lt;active&gt;&#xa;  WORKGROUP&lt;00&gt;        Flags: &lt;group&gt;&lt;active&gt;&#xa;  WORKGROUP&lt;1d&gt;        Flags: &lt;unique&gt;&lt;active&gt;&#xa;  WORKGROUP&lt;1e&gt;        Flags: &lt;group&gt;&lt;active&gt;&#xa;Statistics:&#xa;  00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00&#xa;  00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00&#xa;  00:00:00:00:00:00:00:00:00:00:00:00:00:00"/><script id="smb-security-mode" output="&#xa;  account_used: guest&#xa;  authentication_level: user&#xa;  challenge_response: supported&#xa;  message_signing: disabled (dangerous, but default)"><elem key="account_used">guest</elem>
+<elem key="authentication_level">user</elem>
+<elem key="challenge_response">supported</elem>
+<elem key="message_signing">disabled</elem>
+</script><script id="smb-os-discovery" output="&#xa;  OS: Windows 6.1 (Samba 4.7.6-Ubuntu)&#xa;  Computer name: cherryblossom&#xa;  NetBIOS computer name: UBUNTU\x00&#xa;  Domain name: \x00&#xa;  FQDN: cherryblossom&#xa;  System time: 2026-11-30T02:10:14+00:00&#xa;"><elem key="os">Windows 6.1</elem>
+<elem key="lanmanager">Samba 4.7.6-Ubuntu</elem>
+<elem key="server">UBUNTU\x00</elem>
+<elem key="date">2026-11-30T02:10:14+00:00</elem>
+<elem key="fqdn">cherryblossom</elem>
+<elem key="domain_dns">\x00</elem>
+<elem key="workgroup">WORKGROUP\x00</elem>
+</script><script id="smb2-time" output="&#xa;  date: 2026-11-30T02:10:14&#xa;  start_date: N/A"><elem key="date">2026-11-30T02:10:14</elem>
+<elem key="start_date">N/A</elem>
+</script><script id="p2p-conficker" output="&#xa;  Checking for Conficker.C or higher...&#xa;  Check 1 (port 20280/tcp): CLEAN (Couldn&apos;t connect)&#xa;  Check 2 (port 31933/tcp): CLEAN (Couldn&apos;t connect)&#xa;  Check 3 (port 36497/udp): CLEAN (Failed to receive data)&#xa;  Check 4 (port 20418/udp): CLEAN (Failed to receive data)&#xa;  0/4 checks are positive: Host is CLEAN or ports are blocked&#xa;"/><script id="smb2-security-mode" output="&#xa;  3:1:1: &#xa;    Message signing enabled but not required"><table key="3:1:1">
+<elem>Message signing enabled but not required</elem>
+</table>
+</script></hostscript><times srtt="207937" rttvar="90554" to="570153"/>
+</host>
+<taskbegin task="NSE" time="1796004620"/>
+<taskend task="NSE" time="1796004620"/>
+<taskbegin task="NSE" time="1796004620"/>
+<taskend task="NSE" time="1796004620"/>
+<taskbegin task="NSE" time="1796004620"/>
+<taskend task="NSE" time="1796004620"/>
+<runstats><finished time="1796004620" timestr="Mon Nov 30 05:10:20 2026" summary="Nmap done at Mon Nov 30 05:10:20 2026; 1 IP address (1 host up) scanned in 19.70 seconds" elapsed="19.70" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

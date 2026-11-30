@@ -1,0 +1,5 @@
+# Nmap 7.94SVN scan initiated Mon Nov 30 05:10:01 2026 as: nmap -vvv -p 22,139,445 -4 -sC -sV -oA scan 10.82.155.126
+# Ports scanned: TCP(3;22,139,445) UDP(0;) SCTP(0;) PROTOCOLS(0;)
+Host: 10.82.155.126 ()	Status: Up
+Host: 10.82.155.126 ()	Ports: 22/open/tcp//ssh//OpenSSH 7.6p1 Ubuntu 4ubuntu0.3 (Ubuntu Linux; protocol 2.0)/, 139/open/tcp//netbios-ssn//Samba smbd 3.X - 4.X (workgroup: WORKGROUP)/, 445/open/tcp//netbios-ssn//Samba smbd 4.7.6-Ubuntu (workgroup: WORKGROUP)/
+# Nmap done at Mon Nov 30 05:10:20 2026 -- 1 IP address (1 host up) scanned in 19.70 seconds
