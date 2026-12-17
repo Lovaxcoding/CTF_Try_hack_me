@@ -1,0 +1,23 @@
+# Dirsearch started Wed Dec  2 00:50:30 2026 as: /usr/lib/python3/dist-packages/dirsearch/dirsearch.py -u http://10.80.131.112
+
+403   278B   http://10.80.131.112/.ht_wsr.txt
+403   278B   http://10.80.131.112/.htaccess.bak1
+403   278B   http://10.80.131.112/.htaccess.save
+403   278B   http://10.80.131.112/.htaccess.sample
+403   278B   http://10.80.131.112/.htaccess_extra
+403   278B   http://10.80.131.112/.htaccess_orig
+403   278B   http://10.80.131.112/.htaccess.orig
+403   278B   http://10.80.131.112/.htaccessBAK
+403   278B   http://10.80.131.112/.htaccess_sc
+403   278B   http://10.80.131.112/.htaccessOLD
+403   278B   http://10.80.131.112/.htaccessOLD2
+403   278B   http://10.80.131.112/.htm
+403   278B   http://10.80.131.112/.html
+403   278B   http://10.80.131.112/.htpasswd_test
+403   278B   http://10.80.131.112/.htpasswds
+403   278B   http://10.80.131.112/.httr-oauth
+403   278B   http://10.80.131.112/.php
+200    33B   http://10.80.131.112/admin
+200    61B   http://10.80.131.112/passwd
+403   278B   http://10.80.131.112/server-status
+403   278B   http://10.80.131.112/server-status/

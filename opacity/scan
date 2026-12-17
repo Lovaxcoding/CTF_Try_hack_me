@@ -1,0 +1,60 @@
+# Nmap 7.94SVN scan initiated Thu Dec 10 15:38:46 2026 as: nmap -vvv -p 22,80,139,445 -4 -sC -sV -o scan 10.80.131.116
+Nmap scan report for 10.80.131.116
+Host is up, received syn-ack (0.27s latency).
+Scanned at 2026-12-10 15:38:47 EAT for 22s
+
+PORT    STATE SERVICE     REASON  VERSION
+22/tcp  open  ssh         syn-ack OpenSSH 8.2p1 Ubuntu 4ubuntu0.13 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   3072 60:f1:6f:36:9f:b2:77:79:96:48:4e:1a:a0:1d:0d:c2 (RSA)
+| ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDACzSGBoKpxZXrzDXJFCWkBCrF/w8fmuXJmVi59sgeD/u3ffNr/+K6JgBM4cdD5aV5IUyI5Uien/+liyVToHxqLi+tXnzq5GKyhmBOPtur1n1YD/RMxZfZgu+nQi1HTBbvZYiKwGVmE07lgPx5Mz7ScF/+12UPjurCPJ5d6zNdO04c/1psWLoqOAfPc/ymfxwAmsNhNNWQYxdzNheABDjh7RoD9x9LnByZi1nuyPtaaWIr91p8DFvzpDrFrDej6UHhcqI3HPX7WelLPgfuasK/iWLRwY4cmf9aOo4leyUktkINroCrTSs6JsFWAfWv7h+S8ZIFhYC76A0scKt17OWA3FeFJGZrRN4YOtSx1fdBTldI6KwjibXM3srbdnAChx0gJsRT/X3iHhLsra/DeiHJIgzytiAjq0vyO1bXmKcvVxePMkHOE1iCWnyKxUska0V81JZpzNJ0WGZ2wlFaKeQ2kyC7i7cInU04veM58bhp4tYGrmXUFTjIMBBnKX43ZaE=
+|   256 52:2d:bf:b4:b4:e0:16:78:6d:1f:97:88:4d:b6:3a:c2 (ECDSA)
+| ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBLqzTGJl69l2bZEg6xXtY8RgCJwDg2w0xf14PsGe9hFXj0uLvG9+H6oQZMGulUIz4rKLQBamdl2dWUOhVhM4VBQ=
+|   256 b4:4e:a1:88:f3:19:7f:c4:83:7d:c3:05:af:f6:d5:3d (ED25519)
+|_ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJIzCIS5T0c/m612W6mlRo6s4Jb8LIvcH5xqZs8mXBbb
+80/tcp  open  http        syn-ack Apache httpd 2.4.41 ((Ubuntu))
+| http-cookie-flags: 
+|   /: 
+|     PHPSESSID: 
+|_      httponly flag not set
+| http-title: Login
+|_Requested resource was login.php
+|_http-server-header: Apache/2.4.41 (Ubuntu)
+| http-methods: 
+|_  Supported Methods: GET HEAD POST OPTIONS
+139/tcp open  netbios-ssn syn-ack Samba smbd 4.6.2
+445/tcp open  netbios-ssn syn-ack Samba smbd 4.6.2
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Host script results:
+|_clock-skew: 3h00m52s
+| smb2-security-mode: 
+|   3:1:1: 
+|_    Message signing enabled but not required
+| smb2-time: 
+|   date: 2026-12-10T15:39:54
+|_  start_date: N/A
+| nbstat: NetBIOS name: , NetBIOS user: <unknown>, NetBIOS MAC: <unknown> (unknown)
+| Names:
+|   \x01\x02__MSBROWSE__\x02<01>  Flags: <group><active>
+|   <00>                 Flags: <unique><active>
+|   <03>                 Flags: <unique><active>
+|   <20>                 Flags: <unique><active>
+|   WORKGROUP<00>        Flags: <group><active>
+|   WORKGROUP<1d>        Flags: <unique><active>
+|   WORKGROUP<1e>        Flags: <group><active>
+| Statistics:
+|   00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00
+|   00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00
+|_  00:00:00:00:00:00:00:00:00:00:00:00:00:00
+| p2p-conficker: 
+|   Checking for Conficker.C or higher...
+|   Check 1 (port 54296/tcp): CLEAN (Couldn't connect)
+|   Check 2 (port 7342/tcp): CLEAN (Couldn't connect)
+|   Check 3 (port 17971/udp): CLEAN (Failed to receive data)
+|   Check 4 (port 52800/udp): CLEAN (Failed to receive data)
+|_  0/4 checks are positive: Host is CLEAN or ports are blocked
+
+Read data files from: /usr/bin/../share/nmap
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Dec 10 15:39:09 2026 -- 1 IP address (1 host up) scanned in 22.67 seconds

@@ -1,3 +1,23 @@
+# Hydra sessions
+hydra.restore
+hydra.restore.*
+
+# Large challenge artifacts
+*.pcap
+*.pcapng
+*.mem
+*.mp4
+
+# Generated wordlists
+rockyou.txt
+*wordlist*
+directory-list-*.txt
+
+# Temporary databases and dumps
+*.sqlite
+*.sqlite3
+
+adventofcyber2026/
 # Executables
 *.pck
 createdump

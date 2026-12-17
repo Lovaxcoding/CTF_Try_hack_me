@@ -1,0 +1,24 @@
+# Dirsearch started Wed Dec  2 00:56:42 2026 as: /usr/lib/python3/dist-packages/dirsearch/dirsearch.py -u http://10.80.131.112:8890
+
+403   280B   http://10.80.131.112:8890/.ht_wsr.txt
+403   280B   http://10.80.131.112:8890/.htaccess.bak1
+403   280B   http://10.80.131.112:8890/.htaccess.sample
+403   280B   http://10.80.131.112:8890/.htaccess.orig
+403   280B   http://10.80.131.112:8890/.htaccess.save
+403   280B   http://10.80.131.112:8890/.htaccess_extra
+403   280B   http://10.80.131.112:8890/.htaccess_orig
+403   280B   http://10.80.131.112:8890/.htaccess_sc
+403   280B   http://10.80.131.112:8890/.htaccessOLD
+403   280B   http://10.80.131.112:8890/.htaccessOLD2
+403   280B   http://10.80.131.112:8890/.htaccessBAK
+403   280B   http://10.80.131.112:8890/.htm
+403   280B   http://10.80.131.112:8890/.html
+403   280B   http://10.80.131.112:8890/.httr-oauth
+403   280B   http://10.80.131.112:8890/.htpasswd_test
+403   280B   http://10.80.131.112:8890/.htpasswds
+403   280B   http://10.80.131.112:8890/.php
+301   318B   http://10.80.131.112:8890/80    -> REDIRECTS TO: http://10.80.131.112:8890/80/
+302     0B   http://10.80.131.112:8890/portal/    -> REDIRECTS TO: interface/login/login.php?site=default
+301   322B   http://10.80.131.112:8890/portal    -> REDIRECTS TO: http://10.80.131.112:8890/portal/
+403   280B   http://10.80.131.112:8890/server-status
+403   280B   http://10.80.131.112:8890/server-status/

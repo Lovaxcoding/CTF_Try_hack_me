@@ -1,0 +1,5 @@
+# Nmap 7.94SVN scan initiated Wed Dec  2 00:40:54 2026 as: nmap -vvv -p 21,22,80,5900,8890 -4 -sC -sV -oA scan 10.80.131.112
+# Ports scanned: TCP(5;21-22,80,5900,8890) UDP(0;) SCTP(0;) PROTOCOLS(0;)
+Host: 10.80.131.112 ()	Status: Up
+Host: 10.80.131.112 ()	Ports: 21/open/tcp//ftp//vsftpd 3.0.3/, 22/open/tcp//ssh//OpenSSH 8.2p1 Ubuntu 4ubuntu0.4 (Ubuntu Linux; protocol 2.0)/, 80/open/tcp//http//Apache httpd 2.4.41 ((Ubuntu))/, 5900/open/tcp//mysql//MySQL 5.5.5-10.3.31-MariaDB-0+deb10u1/, 8890/open/tcp//http//Apache httpd 2.4.41 ((Ubuntu))/
+# Nmap done at Wed Dec  2 00:41:25 2026 -- 1 IP address (1 host up) scanned in 31.84 seconds

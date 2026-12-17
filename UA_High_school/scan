@@ -1,0 +1,24 @@
+# Nmap 7.94SVN scan initiated Thu Dec 10 13:30:40 2026 as: nmap -vvv -p 22,80 -4 -sC -sV -o scan 10.82.171.214
+Nmap scan report for 10.82.171.214
+Host is up, received syn-ack (0.29s latency).
+Scanned at 2026-12-10 13:30:42 EAT for 16s
+
+PORT   STATE SERVICE REASON  VERSION
+22/tcp open  ssh     syn-ack OpenSSH 8.2p1 Ubuntu 4ubuntu0.13 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   3072 a7:61:70:41:e8:58:90:64:94:51:e1:59:02:ed:a7:a2 (RSA)
+| ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQCi4r9TNQZlWIzMVEmTRqTjI22E7jF9Z1W3AwcUPWv8wEMmgoBcn0i3/zn02SyvrX5cFydokBe9K1Y3v6EFgMnPz1UpCqJIhiefaNyPn0KksjvNiExNSDHxvEY7s9HEMSQ+cCb8jxm9FTGIgN0Yy5PYp1l7JEQ8iqDUgTNWx4we1b1JkPIcCBy9KsOe2GKIp177n3h/3g7TqzB/Itq1elRKd0tICnvTbtIqYfOV42V+SIsTnr5hJAN73VODzkJhPHkEpCDPoek6CA+aonQR65PD4U4e2v780nl9FUjKWzmdlY3nvjO+FhjpMBXfQYzz56QaFNGvI7YUqdaj36L7Oef8/n9NsCWu2PsUOyvZrrCe1AlB6aGHW0dpQghMdN5MJHqxR0rMCNYM61ATuCjljopdRKqwnIFvs4rc2BDL6Y8e4RI9bwl4qR4tzsJdRXW88rS/HuKrUfPeo2kGPsngYIvTRxGFKTO9ipxfPKIhOJKyPq0OFgrerKmDBg71ROFFzQE=
+|   256 ab:b8:26:03:f6:0e:4c:87:21:7e:d5:b2:da:86:f1:fb (ECDSA)
+| ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBLIMsMIVT7XFnO//OX5CAH6bDNeoJe/+XcE1n54UndBzcaAsdvtUfloVhhXyNgqQWLUuT2TE7flQUKxNVjO2+zc=
+|   256 64:22:bd:8d:7c:1a:47:36:8f:8d:b6:c8:c8:fc:22:eb (ED25519)
+|_ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBTFt14Izo3XodtIot8AggZ2D+d/nAKDxl8ChczKYOT2
+80/tcp open  http    syn-ack Apache httpd 2.4.41 ((Ubuntu))
+| http-methods: 
+|_  Supported Methods: GET POST OPTIONS HEAD
+|_http-server-header: Apache/2.4.41 (Ubuntu)
+|_http-title: U.A. High School
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Read data files from: /usr/bin/../share/nmap
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Dec 10 13:30:58 2026 -- 1 IP address (1 host up) scanned in 17.76 seconds
